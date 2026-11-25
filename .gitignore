@@ -18,6 +18,7 @@ pnpm-debug.log*
 
 # 构建期生成，随内容变化，不提交
 public/data/
+public/api/v1/data/
 public/llms.txt
 
 .dbg/
